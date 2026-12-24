@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>To All, from Zach</title>
+<meta name="description" content="A parcel has arrived for you.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="To All, from Zach">
+<meta property="og:description" content="A parcel has arrived for you.">
+<meta property="og:url" content="https://375220145-zach.github.io/xmas-to-all/">
+<meta property="og:image" content="https://375220145-zach.github.io/xmas-to-all/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070a16">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Petit+Formal+Script&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#fbf1df;--soft:#d9cdbb;--gold:#f3c77c;--night:#070a16;--script:"Petit Formal Script","Noto Serif SC","Songti SC",serif;--sans:"Alegreya Sans","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;overflow:hidden;background:var(--night)}
+body{color:var(--ink);font:18px/1.45 var(--sans);position:relative;background:linear-gradient(#070a16,#141329 62%,#2b1c2c 70%,#070a16 71%);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;opacity:0;transition:opacity 1.6s}
+canvas.on{opacity:1}
+.layer{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .9s,visibility 0s .9s;
+padding:max(7vh,calc(env(safe-area-inset-top,0px) + 56px)) max(22px,env(safe-area-inset-right,0px)) max(5vh,calc(env(safe-area-inset-bottom,0px) + 22px)) max(22px,env(safe-area-inset-left,0px))}
+body[data-s=cover] #cover,body[data-s=hold] #hold,body[data-s=lit] #lit{opacity:1;visibility:visible;transition:opacity 1.2s .2s,visibility 0s}
+body[data-s=lit] #lit{transition-delay:2.6s,0s}
+h1,.greet{font:400 clamp(34px,10.5vw,60px)/1.18 var(--script);margin:0;text-wrap:balance;overflow-wrap:anywhere;text-shadow:0 2px 24px #05070f}
+p{margin:0;text-wrap:balance;text-shadow:0 1px 14px #05070f,0 0 3px #05070f}
+.sub{color:var(--soft);margin-top:12px;font-size:19px}
+h1,.greet{padding:.12em .3em;margin:-.12em -.3em;-webkit-mask:linear-gradient(98deg,#000 44%,#0000 56%) 0 0/250% 100% no-repeat;mask:linear-gradient(98deg,#000 44%,#0000 56%) 0 0/250% 100% no-repeat}
+@keyframes write{from{-webkit-mask-position:100% 0;mask-position:100% 0}to{-webkit-mask-position:0 0;mask-position:0 0}}
+@keyframes show{to{opacity:1}}
+.swash{display:block;width:min(228px,56vw);margin:14px auto 0;overflow:visible;fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;filter:drop-shadow(0 1px 6px #05070f)}.swash path{stroke-dasharray:1;stroke-dashoffset:0}@keyframes draw{from{stroke-dashoffset:1}}
+body:not(.up) #who,body:not(.up) .swash{opacity:0;animation:show .6s 7s forwards}
+.up #who{animation:write 2.3s .5s cubic-bezier(.5,.1,.4,1) backwards}.up .swash path{animation:draw 1.7s 1.7s cubic-bezier(.5,0,.2,1) backwards}
+body[data-s=lit] #greet{animation:write 2.4s 2.7s cubic-bezier(.5,.1,.4,1) backwards}
+button{font:500 18px/1 var(--sans);color:var(--ink);background:none;border:0;min-height:48px;padding:0 22px;border-radius:26px;pointer-events:auto;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.main{background:var(--gold);color:#241405;font-weight:700;min-height:54px;padding:0 34px;border-radius:28px}
+.main:hover{background:#ffd993}.ghost{background:#0a0d1ab8;box-shadow:inset 0 0 0 1.5px #f3c77c8c}.ghost:hover{background:#1a1a2ce0}
+#tip{font-size:22px;font-weight:500}#press{position:relative;width:104px;height:104px;border-radius:50%;padding:0;touch-action:none;display:grid;place-items:center}
+#press svg{position:absolute;inset:0;transform:rotate(-90deg)}#press circle{fill:none;stroke-width:3}#press .a{stroke:#fbf1df40}#press .b{stroke:var(--gold);stroke-width:5;stroke-linecap:round;stroke-dasharray:302;stroke-dashoffset:302}
+#press i{width:46px;height:46px;border-radius:50%;background:radial-gradient(#fff3d6,#f3b45c 45%,#f3b45c00 72%);animation:br 2.4s ease-in-out infinite}#press.go i{animation:none;transform:scale(1.45);transition:transform .5s}
+@keyframes br{50%{transform:scale(1.28)}}
+#hold{background:linear-gradient(#04061000 70%,#04061090 80%,#040610c0)}.foot{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%}
+.greet{transition:-webkit-mask-position 1.9s cubic-bezier(.4,.1,.4,1),mask-position 1.9s cubic-bezier(.4,.1,.4,1),opacity .1s}.greet.off{opacity:0;-webkit-mask-position:100% 0;mask-position:100% 0;transition:opacity .7s,-webkit-mask-position 0s .72s,mask-position 0s .72s}#lit .greet{min-height:2.4em}
+#lit{background:linear-gradient(#04061000 72%,#040610a8 84%,#040610d8)}#note{max-width:30ch;font-size:20px;line-height:1.38;overflow-wrap:anywhere}#from{color:var(--gold);font-weight:500;overflow-wrap:anywhere}#from:empty{display:none}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+#bar{position:absolute;z-index:3;top:calc(env(safe-area-inset-top,0px) + 6px);right:max(8px,env(safe-area-inset-right,0px));display:flex}
+#bar::before{content:"";position:absolute;z-index:-1;inset:-50px -60px -34px -90px;background:radial-gradient(closest-side,rgba(5,8,22,.38),rgba(5,8,22,0));opacity:0;transition:opacity 3s;pointer-events:none}body[data-s=lit] #bar::before{opacity:1}body[data-s=lit] #bar button{color:#fff6e4}#bar button{min-width:48px;padding:0 10px;font-size:16px;color:var(--soft);text-shadow:0 1px 8px #000}#bar svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}#mute[aria-pressed=true] .w{display:none}#mute[aria-pressed=false] .x{display:none}
+.sheet{position:absolute;z-index:4;left:0;right:0;bottom:0;max-height:100%;overflow:auto;background:#f4ead6;color:#2a1f16;padding:24px max(22px,env(safe-area-inset-right,0px)) max(24px,calc(env(safe-area-inset-bottom,0px) + 18px)) max(22px,env(safe-area-inset-left,0px));transform:translateY(105%);visibility:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1),visibility 0s .5s;border-radius:18px 18px 0 0}
+.sheet.up{transform:none;visibility:visible;transition:transform .5s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.sheet form{max-width:440px;margin:0 auto;display:grid;gap:12px}.sheet h2{font:400 27px/1.25 var(--script);margin:0 44px 2px 0}
+.sheet label{display:grid;gap:5px;font-weight:500;font-size:17px}.sheet p{text-shadow:none;font-size:16px;color:#5d4c3c;text-wrap:pretty}
+input,textarea{font:400 18px/1.35 var(--sans);color:#2a1f16;background:#fffaf0;border:1.5px solid #b79f80;border-radius:8px;padding:11px 12px;width:100%;resize:none;-webkit-user-select:text;user-select:text}
+.sheet .main{background:#8f1320;color:#fff6e6;width:100%}.sheet .main:hover{background:#a81a29}.sheet .x{position:absolute;top:12px;right:max(10px,env(safe-area-inset-right,0px));color:#2a1f16;padding:0;width:48px;font-size:28px;font-weight:400}
+#link{font-size:15px;color:#5d4c3c}
+#fly{position:absolute;z-index:2;left:0;right:0;bottom:30%;text-align:center;font:400 26px/1.35 var(--script);padding:0 28px;pointer-events:none;opacity:0;text-shadow:0 0 22px #f3b45c;overflow-wrap:anywhere}
+#fly.go{animation:fly 3.4s ease-in forwards}@keyframes fly{0%{opacity:0;transform:none}18%{opacity:1}55%{opacity:1;filter:none}100%{opacity:0;transform:translateY(-34vh) scale(.12);filter:blur(3px)}}
+[hidden]{display:none!important}
+.nogl canvas{display:none}body.nogl{background:#070a16 url(tree.jpg) center/cover}
+@media(min-aspect-ratio:105/100){.swash{margin-left:0}#lit,#hold{background:none}.layer{align-items:flex-start;text-align:left;justify-content:center;gap:34px;padding-left:max(6vw,env(safe-area-inset-left,0px));padding-right:56vw}.foot{align-items:flex-start}.row{justify-content:flex-start}h1,.greet{font-size:clamp(30px,4.6vw,72px)}#lit .foot{gap:18px}#note{font-size:clamp(20px,1.9vw,28px)}.sheet{left:auto;width:min(480px,100%);top:0;border-radius:0;transform:translateX(105%);display:grid;align-content:center}#fly{right:50%;bottom:40%}}
+@media(max-aspect-ratio:105/100){#lit .foot{gap:8px;margin-bottom:-12px}#note{font-size:19px;line-height:1.32}#lit .row{margin-top:3px}}
+@media(max-height:480px){.layer{gap:16px;padding-top:44px;padding-bottom:14px}#press{width:76px;height:76px}#note{font-size:17px}}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01s!important;animation-duration:.01s!important}#press i{animation:none}}
+</style>
+</head>
+<body data-s="cover">
+<canvas id="c" aria-label="A Christmas tree at night, standing in still water under the southern stars"></canvas>
+
+<div id="bar">
+  <button id="lang" type="button" lang="zh">中文</button>
+  <button id="mute" type="button" aria-pressed="false" aria-label="Mute"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z"/><path class="w" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="x" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
+</div>
+
+<section class="layer" id="cover"><div><h1 id="who">To All</h1><svg class="swash" viewBox="0 0 240 24" aria-hidden="true"><path pathLength="1" d="M4 15C34 3 74 3 104 11c9 2.400 14 8 8.500 11.200-5 2.900-10.500-1.200-7-6.600C112 5 152 3 236 9"/></svg><p class="sub" data-t="sub">A parcel has arrived for you.</p></div><button class="main" id="open" type="button" data-t="open">Open it</button></section>
+<section class="layer" id="hold"><span></span><div class="foot"><p id="tip" data-t="tip">Press and hold to light the tree</p>
+  <button id="press" type="button" aria-label="Press and hold to light the tree"><svg viewBox="0 0 104 104" aria-hidden="true"><circle class="a" cx="52" cy="52" r="48"/><circle class="b" id="ring" cx="52" cy="52" r="48"/></svg><i></i></button></div></section>
+<section class="layer" id="lit"><div class="greet" id="greet" lang="en">Merry Christmas</div>
+  <div class="foot"><p id="note"></p><div id="from"></div><div class="row"><button class="main" id="bWish" type="button" data-t="bWish">Make a wish</button><button class="ghost" id="bSend" type="button" data-t="bSend">Send a tree</button></div></div></section>
+<div id="fly" aria-hidden="true"></div>
+<script src="sound.js"></script>
+
+<aside class="sheet" id="sWish" aria-label="Make a wish"><button class="x" type="button" aria-label="Close">×</button><form id="fWish"><h2 data-t="wishH">Make a wish</h2><label><span data-t="wishL">Write it here and it goes up as a star</span><textarea id="wish" rows="3" maxlength="120"></textarea></label><p data-t="wishP">Only you know what it says. It isn't saved or sent anywhere.</p><button class="main" data-t="wishB">Let it go</button></form></aside>
+<aside class="sheet" id="sSend" aria-label="Send a tree"><button class="x" type="button" aria-label="Close">×</button><form id="fSend"><h2 data-t="sendH">Send this tree to someone</h2><label><span data-t="lTo">Who is it for?</span><input id="to" maxlength="28" autocomplete="off"></label><label><span data-t="lNote">What do you want to say?</span><textarea id="say" rows="2" maxlength="110"></textarea></label><label><span data-t="lFrom">From</span><input id="by" maxlength="28" autocomplete="off"></label><button class="main" id="copy" data-t="copy">Copy the link</button><p id="hint" data-t="hint" role="status">Paste it into WhatsApp. The parcel will have their name on it.</p><label id="link" hidden><span data-t="lLink">The link</span><input id="url" readonly></label></form></aside>
+
+<script>
+{
+const LINK = location.origin + location.pathname.replace(/index\.html$/, ''); // address of this page, used by "Copy the link"
+const $ = id => document.getElementById(id), body = document.body;
+const TX = {
+ en:{lang:'中文',you:'All',forN:n=>'To '+n,sub:'A parcel has arrived for you.',open:'Open it',wait:'One moment…',tip:'Press and hold to light the tree',keep:'Keep holding, all the way to the star',note:'May your house be full, your table be long, and your road home be safe.',by:n=>'From '+n,bWish:'Make a wish',bSend:'Send a tree',wishH:'Make a wish',wishL:'Write it here and it goes up as a star',wishP:"Only you know what it says. It isn't saved or sent anywhere.",wishB:'Let it go',sendH:'Send this tree to someone',lTo:'Who is it for?',lNote:'What do you want to say?',lFrom:'From',copy:'Copy the link',hint:'Paste it into WhatsApp. The parcel will have their name on it.',done:'Copied. Paste it into WhatsApp.',fail:'Press and hold the link below to copy it.',lLink:'The link',mute:'Mute',day:'25 December'},
+ zh:{lang:'English',you:'All',forN:n=>'To '+n,sub:'有一个你们的包裹到了。',subTo:'有一个你的包裹到了。',open:'打开它',wait:'稍等…',tip:'按住，把树点亮',keep:'别松手，一直到星星',note:'愿你家里热闹，饭桌很长，回家的路都平安。',by:n=>'From '+n,bWish:'许个愿',bSend:'送一棵树',wishH:'许个愿',wishL:'写下来，它会升上去变成一颗星',wishP:'只有你知道写了什么，不会保存，也不会发出去。',wishB:'放它走',sendH:'把这棵树送给一个人',lTo:'送给谁？',lNote:'想对 TA 说什么？',lFrom:'你的名字',copy:'复制链接',hint:'粘贴到 WhatsApp 或微信，包裹上会写着 TA 的名字。',done:'已复制，去粘贴发送吧。',fail:'长按下面的链接复制。',lLink:'链接',mute:'静音',day:'12 月 25 日'}
+};
+// The greetings follow The Citizen's list of Christmas greetings in South Africa's languages.
+const HI = [['en','Merry Christmas'],['zu','Ukhisimusi omuhle'],['st','Keresemese e monate'],['af','Geseënde Kersfees'],['tn','Masego a Keresemose'],['xh','Krisimesi emnandi'],['nso','Mahlogonolo a Keresemose'],['zh','圣诞快乐']];
+let lang = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en', gift = {to:'',note:'',from:'Zach'}, tree = null, hiT = 0, hiI = 0, chimeI = 0, readyToOpen = false;
+const snd = makeSound();
+
+const ME = 'Zach'; // who the tree is from when the link names nobody
+/* the name and the words travel in the link: #for-Thabo--Thank-you--Zach, or #gift-… for other letters */
+const AZ='0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+const pack = g => { const a=[g.to,g.note,g.from].map(s=>s.trim().replace(/\s+/g,' ')); if(a[2]&&a.every((s,i)=>/^[A-Za-z0-9 ]+$/.test(s)||i===1&&!s))return 'for-'+a.map(s=>s.replace(/ /g,'-')).join('--'); let n=1n; for(const b of new TextEncoder().encode(JSON.stringify(a)))n=n*256n+BigInt(b); let s=''; while(n){s=AZ[Number(n%62n)]+s;n/=62n;} return 'gift-'+s; };
+const unpack = h => { const g={to:'',note:'',from:ME}; try { let a; h=decodeURIComponent(h.replace(/^#/,'')); if(h.startsWith('for-'))a=h.slice(4).split('--').map(s=>s.replace(/-/g,' ')); else if(h.startsWith('gift-')&&h.length<900){let n=0n;for(const c of h.slice(5)){const i=AZ.indexOf(c);if(i<0)return g;n=n*62n+BigInt(i);}const b=[];while(n>1n){b.unshift(Number(n%256n));n/=256n;}a=JSON.parse(new TextDecoder().decode(new Uint8Array(b)));} if(Array.isArray(a)){g.to=String(a[0]||'').trim().slice(0,28);g.note=String(a[1]||'').trim().slice(0,110);g.from=String(a[2]??ME).trim().slice(0,28);} } catch(e){} return g; };
+
+function cjk(s){ if(/[^\u0000-\u024f\u2000-\u206f]/.test(s)&&!$('cjk')){const l=document.createElement('link');l.id='cjk';l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400&display=swap';l.onload=()=>document.fonts.load('40px "Noto Serif SC"',s).then(label,()=>{});document.head.append(l);} }
+function label(){ const t=TX[lang]; tree&&tree.drawLabel(t.forN(gift.to||t.you),gift.from&&t.by(gift.from),t.day); }
+function words(){ const t=TX[lang]; document.documentElement.lang=lang==='zh'?'zh-CN':'en'; document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]); $('lang').textContent=t.lang; $('lang').lang=lang==='zh'?'en':'zh'; $('mute').setAttribute('aria-label',t.mute); $('press').setAttribute('aria-label',t.tip); $('sWish').setAttribute('aria-label',t.wishH); $('sSend').setAttribute('aria-label',t.sendH);
+  $('who').textContent=t.forN(gift.to||t.you); document.querySelector('.sub').textContent=gift.to&&t.subTo||t.sub; $('note').textContent=gift.note||t.note; $('from').textContent=gift.from?t.by(gift.from):''; cjk(gift.to+gift.note+gift.from+(lang==='zh'?t.sub:'')); label(); }
+function read(){ gift=unpack(location.hash); words(); }
+$('lang').onclick=()=>{lang=lang==='zh'?'en':'zh';words();if(body.dataset.s==='lit')greet(lang==='zh'?7:0);};
+$('mute').onclick=()=>$('mute').setAttribute('aria-pressed',String(!snd.toggle()));
+
+function greet(i){ clearTimeout(hiT); const g=$('greet'); g.classList.add('off'); hiT=setTimeout(()=>{hiI=i%HI.length;g.lang=HI[hiI][0];g.textContent=HI[hiI][1];if(hiI===7)cjk(HI[7][1]);g.classList.remove('off');hiT=setTimeout(()=>greet(hiI+1),i===0||hiI===(lang==='zh'?7:0)?8000:4600);},body.dataset.g?800:0); body.dataset.g=1; }
+function go(s){ body.dataset.s=s; if(s==='lit')greet(lang==='zh'?7:0); }
+
+/* open, then hold */
+let booted=false, waiting=false;
+$('open').onclick=()=>{ snd.start(); if(!booted){waiting=true;$('open').textContent=TX[lang].wait;return;} snd.open(); tree?tree.open():0; go(tree?'hold':'lit'); setTimeout(()=>$('press').focus({preventScroll:true}),300); };
+const N=30, press=$('press'), cv=$('c');
+function hold(v){ if(!tree||tree.st.phase!=='hold')return; tree.hold(v); press.classList.toggle('go',v); snd.air(v?1:0,tree.st.p); $('tip').textContent=v||tree.st.p>.02?TX[lang].keep:TX[lang].tip; }
+let drag=null;
+const pt=e=>[e.clientX,e.clientY];
+for(const el of [cv,press]) el.addEventListener('pointerdown',e=>{ if(el===press)e.preventDefault(); try{el.setPointerCapture(e.pointerId);}catch(x){} const s=body.dataset.s; if(s==='hold')hold(true); else if(s==='lit'&&tree){const[x,y]=pt(e);drag={x,y,x0:x,y0:y,t:e.timeStamp,v:0};tree.st.drag=true;} });
+cv.addEventListener('pointermove',e=>{ if(!drag)return; const dx=e.clientX-drag.x,dt=Math.max(8,e.timeStamp-drag.t); drag.v=drag.v*.6+dx/dt*1000*.4; drag.x=e.clientX; drag.t=e.timeStamp; tree.drag(dx,0); });
+const up=e=>{ hold(false); if(drag&&tree){tree.st.drag=false; if(Math.hypot(e.clientX-drag.x0,e.clientY-drag.y0)<9&&e.type==='pointerup'){const r=tree.tap(e.clientX,e.clientY);if(typeof r==='number')snd.ball(r);}else tree.drag(0,e.timeStamp-drag.t<90?drag.v:0);} drag=null; };
+for(const n of ['pointerup','pointercancel'])addEventListener(n,up); addEventListener('blur',()=>hold(false)); addEventListener('contextmenu',e=>{if(!/INPUT|TEXTAREA/.test(e.target.tagName))e.preventDefault();});
+press.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();if(!e.repeat)hold(true);}}); press.addEventListener('keyup',()=>hold(false));
+addEventListener('keydown',e=>{if(e.key==='Escape')sheet();else if(body.dataset.s==='lit'&&tree&&!/INPUT|TEXTAREA/.test(e.target.tagName)&&/^Arrow(Left|Right)$/.test(e.key))tree.drag(0,e.key==='ArrowLeft'?-160:160);});
+document.addEventListener('visibilitychange',()=>{hold(false);snd.sleep(document.hidden);});
+
+/* sheets */
+let back=null; function sheet(id){ document.querySelectorAll('.sheet').forEach(s=>s.classList.toggle('up',s.id===id)); if(id){back=document.activeElement;}else if(back){back.focus({preventScroll:true});back=null;} }
+document.querySelectorAll('.sheet .x').forEach(b=>b.onclick=()=>sheet());
+$('bWish').onclick=()=>{sheet('sWish');setTimeout(()=>$('wish').focus(),350);}; $('bSend').onclick=()=>{sheet('sSend');setTimeout(()=>$('to').focus(),350);};
+$('fWish').onsubmit=e=>{ e.preventDefault(); const w=$('wish').value.trim(); if(!w){$('wish').focus();return;} $('wish').value=''; $('wish').blur(); sheet(); cjk(w); const f=$('fly'); f.textContent=w; f.classList.remove('go'); void f.offsetWidth; f.classList.add('go'); snd.wish(); setTimeout(()=>tree&&tree.wish(),1900); };
+const fill=()=>{ const g={to:$('to').value,note:$('say').value,from:$('by').value}; const u=LINK+(g.to.trim()?'#'+pack(g):''); $('url').value=u; return u; };
+$('fSend').oninput=fill;
+$('fSend').onsubmit=e=>{ e.preventDefault(); if(!$('to').value.trim()){$('to').focus();return;} const u=fill(); $('link').hidden=false; navigator.clipboard?.writeText?navigator.clipboard.writeText(u).then(()=>{$('hint').textContent=TX[lang].done;},()=>{$('hint').textContent=TX[lang].fail;$('url').select();}):($('hint').textContent=TX[lang].fail,$('url').select()); };
+
+/* start */
+async function boot(){
+  try { if(!window.THREE)throw 0; tree=makeTree(cv,{side:true,still:window.__still,scale:window.__scale,onProgress:p=>{ $('ring').style.strokeDashoffset=302*(1-p); snd.air(1,p,tree.st.sx); const i=Math.floor(p*N); if(i>chimeI){chimeI=i;snd.chime(i,N,tree.st.sx);} },onMeteor:x=>snd.meteor(x),onLit:()=>{snd.air(0,1);snd.ignite();go('lit');},onLost:()=>body.classList.add('nogl')}); window.__tree=tree; await tree.ready; cv.classList.add('on'); }
+  catch(e){ console.error(e); tree=null; body.classList.add('nogl'); }
+  booted=true; body.classList.add('up'); read(); if(waiting)$('open').click(); document.fonts&&document.fonts.load('60px "Petit Formal Script"').then(label,()=>{});
+  const h=window.claude?.hot; h?.snapshot?.(()=>({lit:body.dataset.s==='lit',lang,to:$('to').value,say:$('say').value,by:$('by').value,wish:$('wish').value,open:document.querySelector('.sheet.up')?.id||''}));
+  const re=d=>{ if(!d||!('lit' in d))return; lang=d.lang==='zh'?'zh':'en'; for(const k of ['to','say','by','wish'])$(k).value=d[k]||''; words(); if(d.lit){tree&&tree.light(true);go('lit');if(d.open)sheet(d.open);} };
+  h?.ready?h.ready(re):re(h?.data);
+}
+addEventListener('hashchange',read); read();
+window.__boot=boot;
+}
+</script>
+<script src="models.js"></script>
+<script src="scene.js"></script>
+<script>
+{ // the drawing library comes last, so the words are on screen first
+const urls=['https://cdn.jsdelivr.net/npm/three@0.159.0/build/three.min.js','https://unpkg.com/three@0.159.0/build/three.min.js','three.min.js'];
+const next=i=>{ if(i>=urls.length){__boot();return;} const s=document.createElement('script'); s.src=urls[i]; s.onload=()=>__boot(); s.onerror=()=>next(i+1); document.body.append(s); }; next(0);
+}
+</script>
+</body>
+</html>
